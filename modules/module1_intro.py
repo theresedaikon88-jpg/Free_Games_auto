@@ -126,13 +126,12 @@ class IntroGenerator:
                         release_date_context = f"available {release_date}"
 
             prompt = f"""
-            Create a concise intro script for a YouTube Reel about the game "{clean_game_title}". The script should be 1 minute or less and include:
+            Create a concise intro script for a YouTube Reel about the game "{clean_game_title}" which is currently free to claim. The script should be 1 minute or less and include:
 
             1. A quick introduction about "{clean_game_title}" - what type of game it is and what makes it special
-            2. Release date and latest updates - mention when it was released or will release and any recent significant updates
-            3. Game editions - mention any special editions or versions if available
-            4. Available platforms - list which platforms the game can be played on
-            5. End with an enthusiastic call to action for the viewer to check out the game
+            2. Any recent significant updates of the game
+            3. Mention which platform it is free on and until when it is free (if there's an expiration)
+            4. End with an enthusiastic call to action for the viewer to check out the game and visit allkeyshop.com for more deals
 
             Requirements:
             - Keep it under 1 minute when spoken (concise and to the point)
@@ -141,7 +140,7 @@ class IntroGenerator:
             - EXCLUDE all trademarks, logos, and symbols (™, ®, ©, TM)
             - Do NOT include company names or trademark references
             - Do NOT include any price information, comparisons, or store references
-            - End with an exciting call to action
+            - End with an exciting call to visit allkeyshop.com for more deals
 
             Context: {context}
             
